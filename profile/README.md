@@ -1,4 +1,4 @@
-# 291 Group & Co.
+# 291 Group Inc.
 
 **RF awareness for everyone, not just militaries.**
 
